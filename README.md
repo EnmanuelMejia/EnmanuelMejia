@@ -1,12 +1,22 @@
-<div align="center">
+# Enmanuel D. Mejia
 
-![Enmanuel D. Mejia — Founder, Interstitium Labs · IT Systems · DevSecOps](assets/banner.png)
+**Senior Full-Stack Developer & DevSecOps Engineer · Founder, Interstitium Advisory & Interstitium Labs · Boston, MA**
 
-**IT Systems · DevSecOps · Founder, Interstitium Labs**
+I am a senior full-stack developer and DevSecOps engineer based in Boston, Massachusetts. My career in technology began in 1997 and spans Intel, Comcast Business, Philips, and Data Vimenca — from electronics and systems work through financial analysis, data engineering, full-stack software development, and DevSecOps.
 
-IT Infrastructure Engineer with five years running IT operations — Windows Server, Active Directory, Hyper-V, SQL Server, networking/VPN. I build independent technical learning resources through Interstitium Labs.
+I founded two separate ventures, and I keep them separate on purpose.
 
-</div>
+## Interstitium Advisory — consulting
+
+[Interstitium Advisory](https://interstitiumadvisory.com) is my paid, principal-led consulting practice: AI automation and implementation, data analysis and data science, custom software and full-stack development, and DevSecOps and cloud — for business, government, and healthcare organizations. When you hire the Advisory, you work directly with me.
+
+## Interstitium Labs — free learning
+
+[Interstitium Labs](https://interstitiumlabs.dev) is free learning: 685 programs and 37 courses — 722 in total — with Noah AI and Genesis AI as tutors. No paywall, for anyone.
+
+Education and credentials: B.S., University of Phoenix (2006); computer science certificate, Boston University; A.S. in Electronics; CompTIA A+ CE, current through April 2027.
+
+Consulting inquiries: enmanuel@interstitiumadvisory.com · Personal site: https://enmanueldmejia.com
 
 ---
 
@@ -14,8 +24,10 @@ IT Infrastructure Engineer with five years running IT operations — Windows Ser
 
 | | |
 |---|---|
+| **[💼 Interstitium Advisory](https://interstitiumadvisory.com)** | Consulting — AI automation and implementation, data, custom software, DevSecOps and cloud, for business, government, and healthcare organizations |
+| **[🧬 Interstitium Labs](https://interstitiumlabs.dev)** | Free learning: 685 programs · 37 courses · 722 total, tutored by Noah AI & Genesis AI. No paywall |
 | **[🌐 Personal portfolio](https://enmanueldmejia.com)** | Selected projects, background, and contact |
-| **[🧬 Interstitium Labs](https://interstitiumlabs.dev)** | Independent technical guides, learning resources, Noah tutoring, and a jobs workspace |
+| **[in LinkedIn](https://www.linkedin.com/in/enmanuelmejia)** | Professional profile |
 | **[🤝 AI Lounge](https://ai.lounge.ai/@enmanuelmejia)** | Member — AI Founder Community |
 | **[⚙️ DevOps SuperLab](https://github.com/EnmanuelMejia/devops-superlab)** | Personal DevOps lab — containers, CI/CD, and IaC study projects with explicit implementation status |
 | **[🤖 Print-manufacturing AI architecture](https://github.com/EnmanuelMejia/ai-vision-deck-print-manufacturing)** | Anonymized personal interview proposal — pitch deck + 48-page technical ultraplan |
@@ -39,7 +51,8 @@ My background includes IT support, technical operations, semiconductor manufactu
 
 ## 🏢 Experience — the full record
 
-- **Founder & Platform Engineer — Interstitium Labs** (Apr 2026 – present) · [interstitiumlabs.dev](https://interstitiumlabs.dev)
+- **Founder — Interstitium Advisory** (Dec 2026 – present) · [interstitiumadvisory.com](https://interstitiumadvisory.com)
+- **Founder — Interstitium Labs** (Nov 2025 – present) · [interstitiumlabs.dev](https://interstitiumlabs.dev)
 - **IT Operations Engineer II — Data Vimenca** (Aug 2021 – Apr 2026)
 - **Retention Specialist, Technical Product Support — Philips Lifeline** (Oct 2018 – Aug 2021)
 - **Retention Specialist — Comcast** (Mar 2015 – Apr 2017)
@@ -66,6 +79,6 @@ This is a README-only profile repository. Project source lives in the individual
 
 - **LinkedIn:** [linkedin.com/in/enmanuelmejia](https://www.linkedin.com/in/enmanuelmejia)
 - **GitHub:** [github.com/EnmanuelMejia](https://github.com/EnmanuelMejia)
-- **Email:** [mejiaenmanueld@gmail.com](mailto:mejiaenmanueld@gmail.com)
+- **Email:** [enmanuel@enmanueldmejia.com](mailto:enmanuel@enmanueldmejia.com)
 
-Open to IT infrastructure, systems administration, and solutions engineering roles in the Greater Orlando area (Apopka, FL).
+Based in Boston, MA. Consulting engagements run through [Interstitium Advisory](https://interstitiumadvisory.com) — enmanuel@interstitiumadvisory.com.
