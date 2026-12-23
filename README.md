@@ -60,9 +60,11 @@ Plus standalone interactive CBTs — CompTIA A+/Network+/Security+, AWS Cloud Pr
 | [devops-superlab](https://github.com/EnmanuelMejia/devops-superlab) | Personal DevOps lab — containers, CI/CD, and IaC, with explicit implementation status on everything |
 | [ai-vision-deck-print-manufacturing](https://github.com/EnmanuelMejia/ai-vision-deck-print-manufacturing) | Anonymized end-to-end AI automation architecture for a commercial print manufacturer — pitch deck + 48-page technical ultraplan |
 | [undocumented-lab-hyperv-pfsense](https://github.com/EnmanuelMejia/undocumented-lab-hyperv-pfsense) | The Undocumented Lab — a Hyper-V + pfSense build documented end to end |
+
+| [septara-app](https://github.com/EnmanuelMejia/septara-app) | Septara — the seven-star rental platform: listings, application, manager console, and automatic lease execution, live at [realtor.enmanueldmejia.com](https://realtor.enmanueldmejia.com) |
 | [lps-enrollment-analysis](https://github.com/EnmanuelMejia/lps-enrollment-analysis) | Massachusetts DESE enrollment analysis, 2019–2024 — Python, matplotlib, stakeholder deck |
 
-**In active development (private source, public when it is ready):** **Prism**, a Rust workspace building a local-first personal computing suite; the **AI factory and civilizations** work behind the Labs — multi-agent systems that build, test, and verify the catalog under mechanical quality gates, running hybrid across local hardware and hosted models; and the next generation of Noah and Genesis as full personal agents, not just tutors.
+**In active development:** **[Prism](https://github.com/EnmanuelMejia/prism)**, a Rust workspace building a local-first personal computing suite (public source); the **AI factory and civilizations** work behind the Labs — multi-agent systems that build, test, and verify the catalog under mechanical quality gates, running hybrid across local hardware and hosted models; and the next generation of Noah and Genesis as full personal agents, not just tutors.
 
 **Work samples:** government audit, accounting, materials-coordination, and research-and-statistics exercises are published in the `fl-*` repositories — each README states the process it was produced for and what it contains.
 
